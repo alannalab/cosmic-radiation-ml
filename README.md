@@ -8,7 +8,7 @@ A supervised regression project that predicts cosmic radiation (Geiger counts pe
 
 ## Question & Hypothesis
 
-- **Question:** Can basic atmospheric sensors redict cosmic radiation?
+- **Question:** Can basic atmospheric sensors predict cosmic radiation?
 - **Background:** Radiation rises steeply with altitude and peaks in the stratosphere (the Regener-Pfotzer maximum, roughly 15–22 km in published flights).
 - **Hypothesis:** Because the relationship isn't a straight line, a flexible non-linear model will clearly beat a linear regression baseline.
 
@@ -79,21 +79,20 @@ The Random Forest's error (25 CPM) nearly matches the 22 CPM of random noise add
 
 ```
 ├── README.md
-├── notebooks/
-│   ├── 01_baseline_model.ipynb     # synthetic data + baseline models
-│   └── 02_real_hasp_data.ipynb     # real HASP data: cleaning, GPS merge, modeling, tuning
+├── 01_baseline_model.ipynb         # synthetic data + baseline models
+├── 02_real_hasp_data.ipynb         # real HASP data: cleaning, GPS merge, modeling, tuning
 └── data/
+    ├── README.md                   # data source and file descriptions
     ├── pyld09_260902_132101.log    # CESARS payload flight log
     └── hasp_gps_20260903.csv       # HASP platform GPS log
 ```
 
-Both data files are publicly available from the [HASP website](https://laspace.lsu.edu/hasp/) (2026 flight, Payload 9).
+Both data files are unmodified copies of public data from the [HASP website](https://laspace.lsu.edu/hasp/) (2026 flight, Payload 9).
 
 ## How to Run
 
-1. Open the notebooks in **Google Colab**.
-2. Put the two data files in your Google Drive at `MyDrive/wicds-cosmic-radiation/data/` (the path the notebooks expect), or change the file paths in notebook 02.
-3. Run `01_baseline_model.ipynb`, then `02_real_hasp_data.ipynb` (**Runtime → Run all**).
+1. Click the **Open in Colab** badge at the top of each notebook.
+2. Run `01_baseline_model.ipynb`, then `02_real_hasp_data.ipynb` (**Runtime → Run all**). Notebook 02 downloads the flight data from this repo's `data/` folder automatically, so no setup is needed.
 
 **Libraries:** `numpy`, `pandas`, `matplotlib`, `scikit-learn` (all preinstalled in Colab).
 
