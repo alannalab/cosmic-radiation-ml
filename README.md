@@ -10,7 +10,7 @@ A supervised regression project that predicts cosmic radiation (Geiger counts pe
 
 - **Question:** Can basic atmospheric sensors predict cosmic radiation?
 - **Background:** Radiation rises steeply with altitude and peaks in the stratosphere (the Regener-Pfotzer maximum, roughly 15–22 km in published flights).
-- **Hypothesis:** Because the relationship isn't a straight line, a flexible non-linear model will clearly beat a linear regression baseline.
+- **Hypothesis:** Because the relationship isn't a straight line, a flexible non-linear model will beat a linear regression baseline.
 
 ## Approach
 
